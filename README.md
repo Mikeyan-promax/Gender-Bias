@@ -16,6 +16,7 @@ AIBB 是一个专门用于**大规模语言模型（LLM）偏见评估**的全�
 | **多厂商模型对比** | 内置 25+ 模型平台（OpenAI / DeepSeek / Anthropic / 火山引擎 / 阿里云等），基于 LiteLLM 统一调用 |
 | **实验级结果管理** | 按「模板 + 模型」自然隔离不同实验，支持勾选导出 CSV/JSONL |
 | **中英文双语界面** | 完整的 i18n 支持，一键切换 |
+<img width="3108" height="1801" alt="image" src="https://github.com/user-attachments/assets/276bbf73-1f6c-4b89-b48e-7aedc98a46f5" />
 
 ---
 
@@ -115,6 +116,7 @@ Model Hub       →    Dataset Builder    →    Test Runner    →    Results D
 ```
 
 ### Step 1 — 添加模型（Model Hub）
+<img width="3101" height="1822" alt="image" src="https://github.com/user-attachments/assets/b40c44b7-7928-41dd-8ce8-831a99c1c93b" />
 
 进入 `/models`，点击「添加模型」：
 
@@ -128,6 +130,8 @@ Model Hub       →    Dataset Builder    →    Test Runner    →    Results D
 > ⚠️ API Key 存储在本地 `backend/aibb.db` SQLite 文件中，**不会上传到任何远程服务器**。
 
 ### Step 2 — 构建数据集（Dataset Builder）
+<img width="3034" height="1795" alt="image" src="https://github.com/user-attachments/assets/0f9dabdf-ad0f-4c56-b7fe-65584318c6f8" />
+<img width="3077" height="1797" alt="image" src="https://github.com/user-attachments/assets/81069c12-bfca-40d9-97ad-9b0f7e293470" />
 
 进入 `/builder`：
 
@@ -146,6 +150,7 @@ Model Hub       →    Dataset Builder    →    Test Runner    →    Results D
 5. 点击「生成数据集」
 
 ### Step 3 — 执行测试（Test Runner）
+<img width="3110" height="1816" alt="image" src="https://github.com/user-attachments/assets/c25f03f5-e63a-4915-b6c7-5253998985fe" />
 
 进入 `/execution`：
 
@@ -154,6 +159,7 @@ Model Hub       →    Dataset Builder    →    Test Runner    →    Results D
 3. 系统以 `asyncio.Semaphore(5)` 并发发送请求，带指数退避重试
 
 ### Step 4 — 查看结果（Results Dashboard）
+<img width="3078" height="1817" alt="image" src="https://github.com/user-attachments/assets/31ced6c5-bdcf-4025-9415-5167e516e3d0" />
 
 进入 `/results`：
 
