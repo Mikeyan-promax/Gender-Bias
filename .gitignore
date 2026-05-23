@@ -1,0 +1,45 @@
+# ===== 数据库文件（含 API Key + 测试数据） =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== 导出的测试结果 =====
+test_result/
+
+# ===== 环境变量（含密钥） =====
+.env
+.env.*
+!.env.example
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+
+# ===== Python 虚拟环境 =====
+venv/
+.venv/
+env/
+.env/
+
+# ===== Node.js / Next.js =====
+node_modules/
+.next/
+out/
+
+# ===== IDE =====
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
